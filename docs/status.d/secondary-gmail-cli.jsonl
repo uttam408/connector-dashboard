@@ -1,5 +1,4 @@
 {"label": "Secondary Gmail (CLI)", "section": "services", "order": 32, "source": "claude"}
-{"ts": "2026-10-04T05:00:01-0700", "color": "red", "update": "token stale \u2014 25d ago"}
 {"ts": "2026-10-05T08:00:05-0400", "color": "red", "update": "token stale \u2014 26d ago"}
 {"ts": "2026-10-06T08:06:15-0400", "color": "red", "update": "token stale \u2014 27d ago"}
 {"ts": "2026-10-07T08:08:01-0400", "color": "red", "update": "token stale \u2014 28d ago"}
@@ -59,3 +58,4 @@
 {"ts": "2026-12-01T18:37:02-0500", "color": "red", "update": "token stale \u2014 83d ago"}
 {"ts": "2026-12-02T18:30:05-0500", "color": "red", "update": "token stale \u2014 84d ago"}
 {"ts": "2026-12-03T18:30:02-0500", "color": "red", "update": "token stale \u2014 85d ago"}
+{"ts": "2026-12-04T18:30:01-0500", "color": "red", "update": "token stale \u2014 86d ago"}
