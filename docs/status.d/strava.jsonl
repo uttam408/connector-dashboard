@@ -1,5 +1,4 @@
 {"label": "Strava", "section": "services", "order": 42, "source": "claude"}
-{"ts": "2026-10-12T08:00:05-0400", "color": "red", "update": "token stale \u2014 47h ago"}
 {"ts": "2026-10-13T08:00:05-0400", "color": "red", "update": "token stale \u2014 3d ago"}
 {"ts": "2026-10-14T08:00:04-0400", "color": "red", "update": "token stale \u2014 4d ago"}
 {"ts": "2026-10-15T08:00:05-0400", "color": "green", "update": "token refreshed 23h ago"}
@@ -59,3 +58,4 @@
 {"ts": "2026-12-12T05:12:54-0500", "color": "green", "update": "token refreshed 21h ago"}
 {"ts": "2026-12-13T05:05:02-0500", "color": "green", "update": "token refreshed 20h ago"}
 {"ts": "2026-12-14T05:05:35-0500", "color": "green", "update": "token refreshed 23h ago"}
+{"ts": "2026-12-15T05:10:07-0500", "color": "red", "update": "token stale \u2014 47h ago"}
