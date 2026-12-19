@@ -1,5 +1,4 @@
 {"label": "Personal Gmail (CLI)", "section": "services", "order": 30, "source": "claude"}
-{"ts": "2026-10-16T08:00:04-0400", "color": "red", "update": "token stale \u2014 9d ago"}
 {"ts": "2026-10-17T08:00:04-0400", "color": "red", "update": "token stale \u2014 10d ago"}
 {"ts": "2026-10-18T05:12:10-0400", "color": "red", "update": "token stale \u2014 11d ago"}
 {"ts": "2026-10-19T05:15:54-0400", "color": "green", "update": "token refreshed 17h ago"}
@@ -59,3 +58,4 @@
 {"ts": "2026-12-16T05:05:05-0500", "color": "green", "update": "token refreshed 20h ago"}
 {"ts": "2026-12-17T05:05:49-0500", "color": "red", "update": "token stale \u2014 44h ago"}
 {"ts": "2026-12-18T05:08:50-0500", "color": "red", "update": "token stale \u2014 3d ago"}
+{"ts": "2026-12-19T05:17:56-0500", "color": "red", "update": "token stale \u2014 4d ago"}
