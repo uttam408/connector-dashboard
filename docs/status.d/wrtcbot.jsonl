@@ -1,5 +1,4 @@
 {"label": "WRTCbot", "section": "agents", "order": 50, "source": "claude", "stale_hours": 170}
-{"ts": "2026-10-12T08:00:05-0400", "color": "gray", "update": "not scheduled today"}
 {"ts": "2026-10-13T08:00:05-0400", "color": "gray", "update": "not scheduled today"}
 {"ts": "2026-10-15T08:00:05-0400", "color": "gray", "update": "not scheduled today"}
 {"ts": "2026-10-16T21:07:16+0000", "color": "green", "update": "coffee sync: 26 drinks drafted, awaiting send", "next": "Wed noon"}
@@ -59,3 +58,4 @@
 {"ts": "2026-12-17T05:05:49-0500", "color": "gray", "update": "not scheduled today"}
 {"ts": "2026-12-18T22:02:56+0000", "color": "green", "update": "coffee sync: 10 drinks drafted, awaiting send", "next": "Wed noon"}
 {"ts": "2026-12-19T05:17:56-0500", "color": "gray", "update": "not scheduled today"}
+{"ts": "2026-12-20T06:01:01-0500", "color": "gray", "update": "not scheduled today"}
